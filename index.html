@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hot Dog do GJ - Peça Agora</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: #fff8f0;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff6b00, #ff8a2d);
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      margin: 5px 0 0 0;
+      font-size: 1.1rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin: 20px 0;
+    }
+
+    nav a {
+      color: #ff6b00;
+      font-weight: bold;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #e55a00;
+    }
+
+    .menu {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .item {
+      background-color: #fff3e0;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .item-content {
+      padding: 15px 20px;
+    }
+
+    .item h2 {
+      margin: 10px 0;
+      color: #ff6b00;
+      font-size: 1.3rem;
+    }
+
+    .item p {
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    .order {
+      text-align: center;
+      margin: 40px 0;
+    }
+
+    .order h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #ff6b00;
+    }
+
+    .order a {
+      background-color: #ff6b00;
+      color: white;
+      padding: 18px 45px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      transition: background-color 0.3s, transform 0.2s;
+      display: inline-block;
+    }
+
+    .order a:hover {
+      background-color: #e55a00;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: linear-gradient(90deg, #ff6b00, #ff8a2d);
+      color: white;
+      text-align: center;
+      padding: 25px 10px;
+      margin-top: 30px;
+      font-size: 1rem;
+    }
+
+    /* Promoção animada */
+    .promo {
+      text-align: center;
+      background-color: #ffefdc;
+      padding: 15px;
+      margin: 20px;
+      border-radius: 15px;
+      font-weight: bold;
+      font-size: 1.1rem;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hot Dog do GJ</h1>
+    <p>O sabor que conquista! 🌭😋</p>
+  </header>
+
+  <nav>
+    <a href="#menu">Menu</a>
+    <a href="#promo">Promoção</a>
+    <a href="#pedido">Peça Agora</a>
+  </nav>
+
+  <section class="promo" id="promo">
+    🌟 Promoção do dia: Combo Hot Dog + Batata + Bebida por R$25! 🌟
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="item">
+      <img src="https://via.placeholder.com/300x200.png?text=O+Clássico+do+GJ" alt="O Clássico do GJ">
+      <div class="item-content">
+        <h2>O Clássico do GJ</h2>
+        <p>Salsicha suculenta com molho especial, carne moída, bacon crocante, vinagrete fresquinho, milho, ervilha, batata palha crocante, ovo de codorna e parmesão ralado. Acompanha molhos à sua escolha.</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="https://via.placeholder.com/300x200.png?text=GJ+Supreme" alt="GJ Supreme">
+      <div class="item-content">
+        <h2>GJ Supreme</h2>
+        <p>Salsicha premium, queijo derretido, bacon crocante, cebola caramelizada e molho especial GJ. Uma explosão de sabor!</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="https://via.placeholder.com/300x200.png?text=GJ+Picante" alt="GJ Picante">
+      <div class="item-content">
+        <h2>GJ Picante 🌶️</h2>
+        <p>Salsicha, molho apimentado, jalapeños, queijo cheddar e crispy onions. Para quem gosta de emoção!</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="https://via.placeholder.com/300x200.png?text=GJ+Veggie" alt="GJ Veggie">
+      <div class="item-content">
+        <h2>GJ Veggie</h2>
+        <p>Salsicha vegetal, mix de legumes, molho especial GJ e pão artesanal. Sabor e leveza em cada mordida.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="order" id="pedido">
+    <h2>Faça seu pedido agora!</h2>
+    <a href="https://wa.me/SEUNUMERODOWHATSAPP" target="_blank">Peça pelo WhatsApp</a>
+  </section>
+
+  <footer id="contato">
+    <p>📍 [Cidade/Bairro] | ⏰ Todos os dias: 11h às 22h | 🌭 Hot Dog do GJ</p>
+  </footer>
+
+</body>
+</html>
